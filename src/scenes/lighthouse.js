@@ -18,7 +18,7 @@ import { LighthouseEngine } from './lighthouse/engine.js';
 // Code: lighthouse/engine.js (modes, camera, light, enemies, puzzles, saving), world.js (rooms,
 // boulders, cracks, eyes, weather), hero.js, tools.js (bombs, arrows), story.js (dialog, items,
 // quests, cutscenes), finale.js (the end), menu.js, hud.js, enemies.js + enemies2.js (foes.js picks),
-// models.js, build.js, rooms-*.js (all the maps), solver.js (reachability / softlock checker) and
+// models.js, build.js, rooms-*.js (all the maps), tests/solver.js (reachability / softlock checker) and
 // strings.js.
 // Progress: game.roster.progress.lighthouse (per profile, core/couch.js saveKey).
 

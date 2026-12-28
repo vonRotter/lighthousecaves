@@ -1,5 +1,5 @@
 // Lighthouse Caves: tile legend and grid helpers. Pure data (no three.js), so the room files and the
-// reachability checker (solver.js) can also run in Node.
+// reachability checker (tests/solver.js) can also run in Node.
 //
 // Every room is a 17 x 11 grid of one-unit tiles. Tile (c, r) has its center at local x = c - 8,
 // z = r - 5 (z grows toward the camera, so row 0 is the top / north wall).

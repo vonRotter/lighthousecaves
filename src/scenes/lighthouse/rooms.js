@@ -1,5 +1,5 @@
 // All rooms of Lighthouse Caves, grouped in areas, plus the shared door table.
-// Pure data: also imported by the reachability checker (solver.js) in Node.
+// Pure data: also imported by the reachability checker (tests/solver.js) in Node.
 
 import { W, H, DIRS, DOOR_TILES } from './tiles.js';
 import { OVER_ROOMS, INSIDE_ROOMS, CAVE_ROOMS } from './rooms-over.js';

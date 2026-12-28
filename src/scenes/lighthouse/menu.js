@@ -173,16 +173,6 @@ export const MenuMixin = {
 
   // ---------- fainted / to be continued ----------
 
-  showTbc() {
-    this.mode = 'tbc';
-    this.tbcT = 0;
-    this.game.audio.playMusic('results');
-    this.hud.setBig({ t1: t('lh.tbc'), t2: t('lh.tbcSub'), t3: tFor(this.host.players[0], 'lh.tbcHint') });
-    speak(`${t('lh.tbc')} ${t('lh.tbcSub')}`, 'narrator');
-    this.sfx('fanfare');
-    for (let i = 0; i < 4; i++) this.later(i * 0.4, () => this.confettiAt(this.hero.x + (Math.random() - 0.5) * 6, this.hero.z - 1));
-  },
-
   updateTbc(inp, dt) {
     this.tbcT += dt;
     if (this.tbcT > 1.5 && (inp.a || inp.b)) {

@@ -34,7 +34,7 @@ npm test         # every test in headless Chromium; npm test -- shell for one fi
 ```
 
 - `src/main.js` starts the game. `src/scenes/lighthouse.js` and `src/scenes/lighthouse/` are the game (its first lines
-  say what is where); `solver.js` checks that the maps can always be finished.
+  say what is where); `tests/solver.js` checks that the maps can always be finished.
 - `src/core/shell.js` is what stands round it: drawing, input, the pause menu, saving. `src/core/couch.js` is the link
   with Couch. The rest of `src/core/` are the shared basics (sound, characters, texts, help settings). They came from
   Couch and are this game's own copy now: a change here changes nothing elsewhere.

@@ -99,9 +99,6 @@ export function saveSettings(id, s) {
   return v;
 }
 
-/** Forget cached settings (tests, or after profiles change outside this module). */
-export function resetAssistCache() { cache = new Map(); version++; }
-
 /**
  * The screen-wide settings for what is on screen now: the profile's when one is playing, else the device
  * default joined with every joined profile (the most help anyone asked for).

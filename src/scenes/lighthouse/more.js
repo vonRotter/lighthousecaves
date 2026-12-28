@@ -140,7 +140,7 @@ export const MoreMixin = {
     const ids = new Set(live.map((r) => r.id));
     const over = live[0].area === 'over';
     this.nearQueue = [];
-    for (const [id, g] of this.near) g.visible = false;
+    for (const g of this.near.values()) g.visible = false;
     if (this.sea) this.sea.visible = over;
     if (!over) return;
     const want = new Set();

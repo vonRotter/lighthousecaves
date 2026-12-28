@@ -106,7 +106,6 @@ export const FinaleMixin = {
 
   *endingScene() {
     const s = this.save;
-    const room = this.room;
     const h = this.hero;
     this.game.audio.playMusic('lhEnd');
     yield 0.8;

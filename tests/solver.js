@@ -17,8 +17,8 @@
 // the right items (they reset when you leave the room; the browser playthrough does them for real).
 // Nodes are numbers: ((room * H + r) * W + c) * 8 + switch bits (one bit per dungeon).
 
-import { W, H, DIRS, DOOR_TILES, TALL, FLOORISH, pegUp, parseMap, ROPE_RANGE, THROW_RANGE, ARROW_RANGE } from './tiles.js';
-import { ROOMS, AREAS, DOORS, neighbor, START, QUESTS, GOLD_SHELLS } from './rooms.js';
+import { W, H, DIRS, DOOR_TILES, TALL, FLOORISH, pegUp, parseMap, ROPE_RANGE, THROW_RANGE, ARROW_RANGE } from '../src/scenes/lighthouse/tiles.js';
+import { ROOMS, AREAS, DOORS, neighbor, START, QUESTS, GOLD_SHELLS } from '../src/scenes/lighthouse/rooms.js';
 
 const SOLID_ENTS = new Set(['chest', 'npc', 'sign', 'save', 'shop', 'decor', 'switch', 'lamp', 'well', 'eye']);
 // What each boss fight needs besides the sword (an inner list means any one of them).

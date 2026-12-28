@@ -2,7 +2,7 @@
 // knocked back, and Runa's ring: a player with real keys wins the first trial, losing is not fainting, and the prize.
 import { open, close, sim, test, assert, done } from './helper.mjs';
 import { validateRooms } from '../src/scenes/lighthouse/rooms.js';
-import { checkWorld } from '../src/scenes/lighthouse/solver.js';
+import { checkWorld } from './solver.js';
 
 await test('the maps are sound, and every order of keys reaches the end', () => {
   const bad = validateRooms(), r = checkWorld();
