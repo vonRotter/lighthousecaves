@@ -22,7 +22,7 @@ const YAW = { s: 0, e: Math.PI / 2, n: Math.PI, w: -Math.PI / 2 };
 export const HeroMixin = {
   makeHero() {
     const p = this.host.players[0];
-    const ch = new Character(p ? p.color : 0x4cc9f0, { hat: p ? p.hat : 1 });
+    const ch = new Character(p ? p.color : 0x4cc9f0, { hat: p ? p.hat : 1, animal: p?.animal });
     ch.group.scale.setScalar(HERO_SCALE);
     this.heroChar = ch;
     // sword on a pivot at hand height
